@@ -6,10 +6,11 @@ AI 편집툴
 
 ## 받기
 
-**[AI-Editor-Setup-1.1.1.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.1/AI-Editor-Setup-1.1.1.exe)** (1.1.1 · 약 944MB)
+**[AI-Editor-Setup-1.1.2.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.2/AI-Editor-Setup-1.1.2.exe)** (1.1.2 · 약 944MB)
 
 - 설치할 때 고른 AI 기능은 인터넷에서 받아요(모두 고르면 6GB 안팎). 받다가 끊기면 설치 파일을 다시 실행해 주세요. 받던 곳부터 이어서 받아요.
 - 편집기의 소스 zip이 설치 파일 안에 들어 있어서 설치 폴더의 `source`에 함께 깔려요.
+- 1.1.2부터는 편집기의 **도움말 › 업데이트 확인…으로** 새 판을 받아 바꿀 수 있어요. 1.1.1 이하는 이 설치 파일을 한 번 실행하면 설치된 곳 위에 새 판으로 바뀌어요(고른 것과 작업은 그대로).
 - 모든 판: [Releases](https://github.com/Zaloking/ai-editor/releases)
 
 **필요한 PC**: 64비트 Windows 10 또는 11, DirectX 11을 쓸 수 있는 그래픽카드, 설치할 것에 따라 2GB ~ 12GB(AI 모델까지 모두 받으면 55GB 안팎).
