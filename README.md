@@ -2,11 +2,11 @@
 
 AI 편집툴
 
-프리미어 프로 방식으로 영상을 편집하는 윈도우 프로그램이에요. 받아 적기 · 자막 · 화자 나누기 · 캡션 번역 · 그림과 영상 만들기 같은 AI 기능이 내 PC 안에서 돌아가요.
+프리미어 프로 방식으로 영상을 편집하는 윈도우 프로그램이에요. 받아 적기 · 자막 · 화자 나누기 · 캡션 번역 · 그림과 영상 만들기 같은 AI 기능이 내 PC 안에서 돌아가요. AI 채팅 패널에서 말로 편집을 시킬 수도 있어요(이 PC의 Qwen 3.5, 또는 내 키로 Claude · ChatGPT · Gemini · Grok).
 
 ## 받기
 
-**[AI-Editor-Setup-1.1.4.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.4/AI-Editor-Setup-1.1.4.exe)** (1.1.4 · 약 945MB)
+**[AI-Editor-Setup-1.1.5.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.5/AI-Editor-Setup-1.1.5.exe)** (1.1.5 · 약 945MB)
 
 - 설치할 때 고른 AI 기능은 인터넷에서 받아요(모두 고르면 6GB 안팎). 받다가 끊기면 설치 파일을 다시 실행해 주세요. 받던 곳부터 이어서 받아요.
 - 편집기의 소스 zip이 설치 파일 안에 들어 있어서 설치 폴더의 `source`에 함께 깔려요.
