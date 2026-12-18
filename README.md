@@ -8,7 +8,7 @@ AI 편집툴
 
 ## 받기
 
-**[AI-Editor-Setup-1.1.13.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.13/AI-Editor-Setup-1.1.13.exe)** (1.1.13 · 약 946MB)
+**[AI-Editor-Setup-1.1.14.exe 받기](https://github.com/Zaloking/ai-editor/releases/download/v1.1.14/AI-Editor-Setup-1.1.14.exe)** (1.1.14 · 약 946MB)
 
 - 설치할 때 고른 AI 기능은 인터넷에서 받아요(모두 고르면 6GB 안팎). 받다가 끊기면 설치 파일을 다시 실행해 주세요. 받던 곳부터 이어서 받아요.
 - 설치할 때 고르지 않은 AI 기능은 나중에 편집기의 **편집 › 기능 더하기 · 빼기…로** 넣거나 뺄 수 있어요(1.1.6부터). 작업과 프로젝트는 그대로 남아요.
@@ -21,6 +21,7 @@ AI 편집툴
 - 1.1.11부터는 **Claude Desktop · Claude Code** 같은 AI 앱이 열린 편집기를 AI 채팅과 같은 도구로 움직일 수 있어요(외부 AI 연결, MCP). **편집 › 외부 AI 연결(MCP)…**에서 켜고 보이는 설정을 그 앱에 넣어요. 편집 하나가 되돌리기 한 단계이고, 네트워크 포트는 열지 않아요.
 - 1.1.12부터는 외부 AI 연결 창에서 쓰는 AI 앱을 골라요. **ChatGPT 데스크톱 · Codex, VS Code(GitHub Copilot), Antigravity(옛 Gemini CLI), Cursor · Grok Build, LM Studio**에 넣을 설정 · 명령과 넣는 곳이 나와서 복사만 하면 돼요.
 - 1.1.13부터는 **효과음 만들기 · 목소리 흉내 · 물체 지우기 · 입 모양 맞추기**를 메뉴와 AI 채팅으로 해요. 목소리 흉내와 입 모양 맞추기는 본인이거나 허락받았을 때만 되고 만든 파일에 AI 표시가 남아요. 장면 편집 감지도 장면 모델(TransNetV2)이 있으면 AI로 찾아요.
+- 1.1.14부터는 처음 쓰는 사람을 위한 **둘러보기 · 예제 프로젝트**(시작 화면의 [예제로 둘러보기]), 글자가 들어오고 나가는 **글자 애니메이션**, 쇼츠로 쓸 만한 곳을 찾아 주는 **하이라이트 찾기**가 생겼어요. 웹판(브라우저 화면)에도 AI 메뉴와 AI 채팅이 들어왔어요.
 - 모든 판: [Releases](https://github.com/Zaloking/ai-editor/releases)
 
 **필요한 PC**: 64비트 Windows 10 또는 11, DirectX 11을 쓸 수 있는 그래픽카드, 설치할 것에 따라 2GB ~ 12GB(AI 모델까지 모두 받으면 80GB 안팎).
